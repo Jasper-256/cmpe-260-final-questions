@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CMPE 260 Final Study</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="topbar" aria-label="Quiz controls">
+        <div>
+          <p class="eyebrow">CMPE 260 Final</p>
+          <h1>Reinforcement Learning Study Drill</h1>
+        </div>
+        <div class="stats" aria-live="polite">
+          <span id="progressText">Question 1 / 1</span>
+          <span id="scoreText">Score 0</span>
+        </div>
+      </section>
+
+      <section class="scope-strip" aria-label="Final scope">
+        <span>Modules 9-17</span>
+        <span>Ignore diffusion imitation learning</span>
+        <span>Lecture-first review</span>
+      </section>
+
+      <section class="quiz-panel" aria-live="polite">
+        <div class="question-meta">
+          <span id="topicTag">Topic</span>
+          <span id="sourceTag">Lecture</span>
+        </div>
+        <h2 id="questionText"></h2>
+        <div id="answers" class="answers"></div>
+        <div id="feedback" class="feedback" hidden></div>
+        <div class="actions">
+          <button id="prevBtn" type="button">Back</button>
+          <button id="nextBtn" type="button">Next</button>
+          <button id="restartBtn" type="button">Restart</button>
+        </div>
+      </section>
+
+      <section class="review-panel">
+        <div class="review-head">
+          <h2>Session Review</h2>
+          <button id="missedBtn" type="button">Missed Only</button>
+        </div>
+        <div id="reviewList" class="review-list"></div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
